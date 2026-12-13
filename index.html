@@ -1139,6 +1139,18 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
         </div>
         <a class="case-image" href="#cs2" onclick="go('cs2');return false;" aria-label="View Focal Point Library case study"><img src="assets/focal-point-library-dashboard.png" alt="Focal Point Library dashboard with search, events, and resources" loading="lazy" decoding="async"></a>
       </article>
+      <article class="case-row reveal">
+        <div class="case-copy">
+          <p class="case-eyebrow"><span>03</span> · Personalized game discovery</p>
+          <h3>Next Play</h3>
+          <p class="case-summary">Helping players decide what to play next with recommendations shaped by their Steam library, feedback, and current mood.</p>
+          <p class="case-impact">Steam integration · Explainable recommendations · Gaming copilot</p>
+          <p class="case-ownership">An independent product connecting discovery UX with a working recommendation system.</p>
+          <p class="case-skills">Product design · Personalization · Full-stack development</p>
+          <a href="#next-play" class="site-action case-link" onclick="go('next-play');return false;">View case study <span class="sr-only">: Next Play</span></a>
+        </div>
+        <a class="case-image" href="#next-play" onclick="go('next-play');return false;" aria-label="View Next Play case study"><img src="assets/next-play-discovery.svg" alt="Illustration of Next Play discovery, recommendation explanations, and the gaming copilot" loading="lazy" decoding="async"></a>
+      </article>
     </div>
     <div class="project-archive-action"><a class="site-action project-archive-link" href="#work" onclick="go('work');return false;">View all projects</a></div>
   </section>
@@ -1200,7 +1212,7 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
       <p class="projects-kicker">Project collection</p>
       <h1 id="archive-heading">All Projects</h1>
       <p class="archive-intro">Explore the research, design decisions, and outcomes behind my work.</p>
-      <p class="archive-count">2 case studies</p>
+      <p class="archive-count">3 case studies</p>
     </header>
     <div class="archive-list">
       <a class="archive-entry" href="#cs1" onclick="go('cs1');return false;" aria-label="View case study: Coach Central">
@@ -1212,9 +1224,38 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
         <img class="archive-thumbnail" src="assets/focal-point-library-dashboard.png" alt="" loading="lazy" />
         <div class="archive-copy"><p class="archive-category">02 · Internal dashboard</p><h2>Library Homepage Redesign</h2><p class="archive-description">Brought events, resources, and updates into one focused dashboard.</p><p class="archive-result">+35% event engagement</p></div>
         <span class="archive-open">View case study</span>
+      </a>      <a class="archive-entry" href="#next-play" onclick="go('next-play');return false;" aria-label="View case study: Next Play">
+        <img class="archive-thumbnail" src="assets/next-play-discovery.svg" alt="" loading="lazy" />
+        <div class="archive-copy"><p class="archive-category">03 · Personalized game discovery</p><h2>Next Play</h2><p class="archive-description">A personal shortlist of games, with reasons to explore each one.</p><p class="archive-result">Steam library · Taste feedback · Gaming copilot</p></div>
+        <span class="archive-open">View case study</span>
       </a>
+
     </div>
   </section>
+</div>
+
+<div id="page-next-play" class="page cs-page coach-library-style">
+  <header class="cs-back-bar">
+    <a href="#projects-anchor" class="cs-back-btn back-link" onclick="go('home','projects-anchor');return false;">Back to selected work</a>
+    <div class="coach-library-hero">
+      <div class="coach-library-heading">
+        <div class="cs-tags coach-project-tags"><span class="cs-tag" style="background:#6535ff">Product Design</span><span class="cs-tag" style="background:var(--teal-dark)">Personalization</span><span class="cs-tag" style="background:#C8693A">Development</span></div>
+        <h1 class="cs-hero-title">Next Play</h1>
+        <p class="cs-hero-sub">Turning “What should I play next?” into a personal shortlist with reasons.</p>
+        <dl class="coach-library-meta"><div><dt class="cs-meta-label">Project</dt><dd class="cs-meta-val">Independent product</dd></div><div><dt class="cs-meta-label">Scope</dt><dd class="cs-meta-val">Discovery UX · Taste profiles · Recommendation system</dd></div><div><dt class="cs-meta-label">Stack</dt><dd class="cs-meta-val">Next.js · TypeScript · Supabase · Steam</dd></div></dl>
+      </div>
+      <figure class="coach-library-figure"><img src="assets/next-play-discovery.svg" alt="Illustrative Next Play discovery interface with recommendation reasons and a conversational copilot" width="1200" height="800" decoding="async"><figcaption>Interface illustration based on the implemented product; not a live screenshot.</figcaption></figure>
+    </div>
+  </header>
+  <main class="cs-body">
+    <section class="cs-section"><p class="cs-section-label">The product challenge</p><h2 class="cs-section-h2">From a Catalog to a Decision</h2><div class="cs-body-text"><p>A long list of games still leaves a player with the same question: which one is right for me? Next Play brings a player's library, explicit preferences, and immediate mood into one discovery experience.</p><p>The product centers on a focused recommendation, an explanation of why it fits, and clear next steps: explore, save, or give feedback.</p></div></section>
+    <section class="cs-section"><p class="cs-section-label">01 · Onboarding</p><h2 class="cs-section-h2">Start With What the Player Already Knows</h2><div class="cs-body-text"><p>The journey begins with connecting a Steam library, shaping a taste profile, and discovering a shortlist. The public landing page shows a labeled example; signed-in players see an experience suited to their connection and library-loading state.</p><p>This makes the first step concrete and keeps sample recommendations distinct from personalized results.</p></div><ol class="resource-discovery-flow"><li><span class="resource-flow-number">01</span><strong>Connect</strong><p>Bring in the Steam library.</p></li><li><span class="resource-flow-number">02</span><strong>Shape</strong><p>Add preferences and game feedback.</p></li><li><span class="resource-flow-number">03</span><strong>Explore</strong><p>Read why a recommendation fits.</p></li><li><span class="resource-flow-number">04</span><strong>Refine</strong><p>Save a game or explain why it is not a fit.</p></li></ol></section>
+    <section class="cs-section"><p class="cs-section-label">02 · Recommendation design</p><h2 class="cs-section-h2">Make Personalization Understandable</h2><div class="cs-learnings"><div class="cs-learning"><h3 class="cs-learning-title">Explain the fit</h3><p class="cs-learning-body">Recommendations draw on library activity, genres, tags, saved games, and feedback. Reasons connect a suggestion to the player's existing taste, giving them context for deciding whether to explore.</p></div><div class="cs-learning"><h3 class="cs-learning-title">Let feedback shape the next pick</h3><p class="cs-learning-body">Taste preferences and “not for me” reasons feed back into ranking. Owned, hidden, saved, and already-shown games are excluded from new discovery slots.</p></div></div></section>
+    <section class="cs-section"><p class="cs-section-label">03 · Conversational discovery</p><h2 class="cs-section-h2">Make Room for Tonight's Mood</h2><div class="cs-body-text"><p>A lasting taste profile does not capture every session. The Gaming Copilot offers starting points such as “Something I can play for 30 minutes” and “A deep, story-rich experience,” alongside a free-text request.</p><p>Session preferences can influence the shortlist without replacing the player's lasting preferences. Game links connect the conversation back to detail pages, while relevant chat responses can refresh recommendations.</p></div></section>
+    <section class="cs-section"><p class="cs-section-label">Implementation</p><h2 class="cs-section-h2">Connecting the Interface to the System</h2><div class="cs-cards-3"><div class="cs-card"><h3 class="cs-card-title">Product foundation</h3><p class="cs-card-body">Next.js, React, TypeScript, and Tailwind power the interface. Supabase supports authentication and persisted player data.</p></div><div class="cs-card"><h3 class="cs-card-title">Personalized ranking</h3><p class="cs-card-body">Steam library signals and explicit feedback shape catalog ranking. Optional AI selection works from a shortlist, with checks that reject promoted picks conflicting with stated dislikes.</p></div><div class="cs-card"><h3 class="cs-card-title">Supporting tools</h3><p class="cs-card-body">Catalog import, game discovery, and review-intelligence tools support recommendation data. Vitest coverage is included for ranking, taste signals, pick guards, and related logic.</p></div></div></section>
+    <section class="cs-section"><p class="cs-section-label">Current scope &amp; next steps</p><h2 class="cs-section-h2">A Working Product to Keep Learning From</h2><div class="cs-body-text"><p>The repository includes discovery, library, saved games, taste profiles, game details, settings, and a conversational copilot. This case study documents the implemented experience rather than measured user outcomes.</p><p>The next validation questions are whether players understand the recommendation reasons, can easily correct a poor fit, and reach a game they want to play with less effort.</p></div></section>
+  </main>
+  <footer class="cs-nav-bottom" aria-label="Case study navigation"><a href="#projects-anchor" class="case-return back-link" onclick="go('home','projects-anchor');return false;">Back to selected work</a><a href="#cs1" class="site-action case-next" onclick="go('cs1');return false;"><span class="case-next-label">Next case study</span><span class="case-next-title">Coach Central</span></a></footer>
 </div>
 <div id="page-cs2" class="page cs-page">
   <div class="cs-back-bar" style="background:var(--sage);">
@@ -1427,7 +1468,7 @@ function restoreRoute(){
  const route=location.hash.slice(1);
  const homeSections=['projects-anchor','about-anchor','contact-anchor'];
  if(homeSections.includes(route))go('home',route,true);
- else if(['home','work','cs1','cs2'].includes(route))go(route,null,true);
+ else if(['home','work','cs1','cs2','next-play'].includes(route))go(route,null,true);
 }
 window.addEventListener('popstate',restoreRoute);
 window.addEventListener('DOMContentLoaded',restoreRoute);
