@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Next Play discovery experience</title><desc id="desc">Illustrative interface showing personalized game discovery, recommendation reasons, and a gaming copilot.</desc>
+<rect width="1200" height="800" rx="24" fill="#f1edff"/>
+<g font-family="Arial,sans-serif">
+<text x="52" y="70" font-size="28" font-weight="700" fill="#211936">Next Play</text>
+<text x="300" y="68" font-size="17" fill="#6535ff">Discover</text><text x="420" y="68" font-size="17" fill="#82788f">My Library</text><text x="550" y="68" font-size="17" fill="#82788f">Saved</text><text x="650" y="68" font-size="17" fill="#82788f">My Taste</text>
+<text x="52" y="147" font-size="13" letter-spacing="2" fill="#756d86">YOUR NEXT PLAY STARTS HERE</text>
+<text x="52" y="199" font-size="40" font-weight="700" fill="#211936">Less searching. More playing.</text>
+<text x="52" y="235" font-size="18" fill="#756d86">A shortlist shaped by your library, feedback, and mood.</text>
+<rect x="52" y="275" width="682" height="330" rx="20" fill="#211936"/>
+<circle cx="637" cy="365" r="103" fill="#453073"/><circle cx="637" cy="365" r="70" fill="#6535ff"/><path d="M580 357h114M637 300v114" stroke="#d8c7ff" stroke-width="6"/><circle cx="680" cy="478" r="28" fill="#9a76ef"/>
+<text x="82" y="319" font-size="12" letter-spacing="2" fill="#cbb8ff">PERSONALIZED DISCOVERY</text>
+<text x="82" y="377" font-size="32" font-weight="700" fill="white">Find your next favorite.</text>
+<text x="82" y="415" font-size="17" fill="#e2daef">Games connected to how you play.</text>
+<path d="M82 448h390" stroke="#63556e"/>
+<text x="82" y="480" font-size="17" font-weight="700" fill="white">Why it fits</text>
+<text x="82" y="510" font-size="16" fill="#e2daef">Reasons grounded in your taste and library.</text>
+<rect x="82" y="541" width="156" height="40" rx="10" fill="#6535ff"/><text x="102" y="567" font-size="14" fill="white">Explore the game</text>
+<rect x="754" y="275" width="394" height="330" rx="20" fill="white" stroke="#ded0fb"/>
+<text x="780" y="318" font-size="23" font-weight="700" fill="#211936">Gaming Copilot</text>
+<text x="780" y="347" font-size="15" fill="#82788f">Start with what you feel like playing.</text>
+<rect x="780" y="375" width="342" height="60" rx="14" fill="#f1edff"/>
+<text x="797" y="411" font-size="15" fill="#6535ff">Something I can play for 30 minutes</text>
+<rect x="780" y="449" width="281" height="44" rx="12" fill="#f1edff"/>
+<text x="797" y="476" font-size="15" fill="#6535ff">A deep, story-rich experience</text>
+<rect x="780" y="535" width="342" height="43" rx="21" fill="white" stroke="#ded0fb"/>
+<text x="798" y="562" font-size="14" fill="#82788f">Ask for a recommendation…</text>
+<text x="52" y="660" font-size="24" font-weight="700" fill="#211936">A discovery loop that learns</text>
+<g font-size="17" fill="#6535ff"><rect x="52" y="688" width="340" height="59" rx="12" fill="#e7dcff"/><text x="78" y="725">01   Connect your Steam library</text><rect x="410" y="688" width="340" height="59" rx="12" fill="#e7dcff"/><text x="437" y="725">02   Shape your taste</text><rect x="768" y="688" width="380" height="59" rx="12" fill="#e7dcff"/><text x="795" y="725">03   Discover, save, and refine</text></g>
+<text x="52" y="780" font-size="12" fill="#756d86">INTERFACE ILLUSTRATION · BASED ON THE IMPLEMENTED PRODUCT</text></g></svg>
