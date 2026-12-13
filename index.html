@@ -1127,21 +1127,10 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
         </div>
         <a class="case-image" href="#cs1" onclick="go('cs1');return false;" aria-label="View Coach Central case study"><img src="assets/coach-central-desktop-mobile.svg" alt="Coach Central desktop and mobile dashboard mockup" loading="lazy" decoding="async"></a>
       </article>
-      <article class="case-row case-row-reverse reveal">
-        <div class="case-copy">
-          <p class="case-eyebrow"><span>02</span> · Library experience</p>
-          <h3>Library Homepage Redesign</h3>
-          <p class="case-summary">Redesigned a static homepage around the events, resources, and updates coaches use most.</p>
-          <p class="case-impact">+35% event engagement</p>
-          <p class="case-ownership">Lead Product Designer · User research, dashboard structure, and UI design.</p>
-          <p class="case-skills">Dashboard UX · Content strategy</p>
-          <a href="#cs2" class="site-action case-link" onclick="go('cs2');return false;">View case study <span class="sr-only">: Library Homepage Redesign</span></a>
-        </div>
-        <a class="case-image" href="#cs2" onclick="go('cs2');return false;" aria-label="View Focal Point Library case study"><img src="assets/focal-point-library-dashboard.png" alt="Focal Point Library dashboard with search, events, and resources" loading="lazy" decoding="async"></a>
-      </article>
+      
       <article class="case-row reveal">
         <div class="case-copy">
-          <p class="case-eyebrow"><span>03</span> · Personalized game discovery</p>
+          <p class="case-eyebrow"><span>02</span> · Personalized game discovery</p>
           <h3>Next Play</h3>
           <p class="case-summary">Helping players decide what to play next with recommendations shaped by their Steam library, feedback, and current mood.</p>
           <p class="case-impact">Steam integration · Explainable recommendations · Gaming copilot</p>
@@ -1212,7 +1201,7 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
       <p class="projects-kicker">Project collection</p>
       <h1 id="archive-heading">All Projects</h1>
       <p class="archive-intro">Explore the research, design decisions, and outcomes behind my work.</p>
-      <p class="archive-count">3 case studies</p>
+      <p class="archive-count">4 case studies</p>
     </header>
     <div class="archive-list">
       <a class="archive-entry" href="#cs1" onclick="go('cs1');return false;" aria-label="View case study: Coach Central">
@@ -1230,6 +1219,11 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
         <span class="archive-open">View case study</span>
       </a>
 
+      <a class="archive-entry" href="#resource-center" onclick="go('resource-center');return false;" aria-label="View case study: FP Resource Center Redesign">
+        <img class="archive-thumbnail" src="assets/fp-resource-center-tools.png" alt="" loading="lazy" />
+        <div class="archive-copy"><p class="archive-category">04 · Resource platform</p><h2>FP Resource Center Redesign</h2><p class="archive-description">Reorganized 300+ resources around the way coaches work.</p><p class="archive-result">Positive coach feedback</p></div>
+        <span class="archive-open">View case study</span>
+      </a>
     </div>
   </section>
 </div>
@@ -1256,6 +1250,61 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
     <section class="cs-section"><p class="cs-section-label">Current scope &amp; next steps</p><h2 class="cs-section-h2">A Working Product to Keep Learning From</h2><div class="cs-body-text"><p>The repository includes discovery, library, saved games, taste profiles, game details, settings, and a conversational copilot. This case study documents the implemented experience rather than measured user outcomes.</p><p>The next validation questions are whether players understand the recommendation reasons, can easily correct a poor fit, and reach a game they want to play with less effort.</p></div></section>
   </main>
   <footer class="cs-nav-bottom" aria-label="Case study navigation"><a href="#projects-anchor" class="case-return back-link" onclick="go('home','projects-anchor');return false;">Back to selected work</a><a href="#cs1" class="site-action case-next" onclick="go('cs1');return false;"><span class="case-next-label">Next case study</span><span class="case-next-title">Coach Central</span></a></footer>
+</div>
+<div id="page-resource-center" class="page flagship">
+  <header class="flag-hero flag-wrap">
+    <button type="button" class="back-link flag-back" onclick="go('home','projects-anchor')">Back to selected work</button>
+    <p class="projects-kicker">FP Resource Center · Resource platform</p>
+    <h1>Making 300+ resources<br>easier to find.</h1>
+    <p class="flag-deck">I redesigned the Resource Center around the work coaches needed to do, from discovery and information architecture to interface design and implementation.</p>
+    <dl class="flag-snapshot">
+      <div><dt>My role</dt><dd>Lead UX Designer</dd></div>
+      <div><dt>Users</dt><dd>Business coaches</dd></div>
+      <div><dt>Scope</dt><dd>Research · IA · UI · Implementation</dd></div>
+      <div><dt>Tools</dt><dd>Figma · Wix</dd></div>
+    </dl>
+    <div class="flag-evidence"><span><strong>12</strong> coach interviews</span><span><strong>300+</strong> resources audited</span><span><strong>Coach feedback</strong> informed the outcome</span></div>
+  </header>
+  <figure class="flag-visual flag-wrap"><img src="assets/fp-resource-center-tools.png" alt="Illustrated preview of the FP Resource Center tools interface"><figcaption>Resource Center interface preview. This illustration introduces the design direction.</figcaption></figure>
+  <nav class="flag-jumps flag-wrap" aria-label="Resource Center case study sections"><a href="#fp-challenge">Challenge</a><a href="#fp-decisions">Design decisions</a><a href="#fp-delivery">Delivery</a><a href="#fp-impact">Impact</a></nav>
+  <main class="flag-wrap">
+    <section class="flag-section flag-two" id="fp-challenge">
+      <div><p class="projects-kicker">The challenge</p><h2>The organization made sense internally. It did less to help coaches find a tool.</h2></div>
+      <div class="flag-prose"><p>Resources were grouped by department, while coaches were looking for ways to complete a task. A dense grid gave tools similar visual weight, leaving users to read through labels to decide where to go.</p><p>The design problem was to make a large collection easier to navigate: clearer entry points, a stronger hierarchy, and consistent interactions across the experience.</p></div>
+    </section>
+    <section class="flag-section flag-research">
+      <p class="projects-kicker">Discovery → direction</p><h2>Research changed what the interface needed to prioritize.</h2>
+      <div class="flag-three"><div><h3>12 coach interviews</h3><p>Coaches described difficulty finding resources relevant to their workflows and a preference for task-based organization.</p><strong>Design implication</strong><p>Use the coach’s task as the starting point for navigation.</p></div><div><h3>300+ resources audited</h3><p>The audit mapped existing content against user needs and identified redundant resources and gaps.</p><strong>Design implication</strong><p>Clarify the structure before polishing individual tiles.</p></div><div><h3>Interface review</h3><p>Inconsistent patterns and weak visual hierarchy made the collection harder to scan and navigate.</p><strong>Design implication</strong><p>Give labels, actions, and reusable components consistent roles.</p></div></div>
+    </section>
+    <section class="flag-section" id="fp-decisions">
+      <p class="projects-kicker">Decision 01 · Information architecture</p><h2>Organize around tasks coaches recognize.</h2>
+      <p class="flag-lead">I reorganized a department-based collection into a workflow-aligned structure, giving users a clearer way to choose where to begin.</p>
+      <div class="flag-comparison"><div><span>Before</span><h3>Start with the organization</h3><ol><li>Choose an internal department</li><li>Scan a uniform set of resource tiles</li><li>Read labels to find a relevant tool</li></ol></div><div><span>After</span><h3>Start with the work</h3><ol><li>Identify the task or workflow</li><li>Scan clearly labeled resources</li><li>Use the relevant tool’s action</li></ol></div></div>
+      <p class="flag-caption">Conceptual summary of the change in organization, rather than a reproduction of the original navigation.</p>
+    </section>
+    <section class="flag-section flag-two">
+      <div><p class="projects-kicker">Decision 02 · Hierarchy</p><h2>Make the next action easier to identify.</h2></div>
+      <div class="flag-prose"><p>The old grid asked users to inspect every tile. I introduced clearer labels, consistent spacing, and stronger visual hierarchy to help coaches distinguish resources and their actions.</p><p>This connected the information architecture to the interface: organizing content was only useful if people could scan it and decide what to do next.</p></div>
+    </section>
+    <section class="flag-section flag-two">
+      <div><p class="projects-kicker">Decision 03 · UI systems</p><h2>Build familiarity across Focal Point tools.</h2></div>
+      <div class="flag-prose"><p>I aligned typography, icons, and interaction patterns with the FP brand and the updated Library. The aim was a consistent experience as coaches moved between platforms.</p><p>A shared visual language also gave the Resource Center a repeatable way to present tools, instead of treating every resource as a separate design problem.</p></div>
+    </section>
+    <section class="flag-section flag-delivery" id="fp-delivery">
+      <p class="projects-kicker">My contribution</p><h2>From discovery to the implemented experience.</h2>
+      <div class="flag-two"><div class="flag-prose"><p>As Lead UX Designer, I connected the research findings to the resource structure and interface, then translated the high-fidelity Figma design into Wix with responsive behavior across desktop and mobile.</p></div><ul class="flag-contributions"><li>Conducted discovery interviews with 12 coaches.</li><li>Audited and mapped 300+ existing resources.</li><li>Defined workflow-aligned resource organization.</li><li>Designed hierarchy, navigation, and high-fidelity UI in Figma.</li><li>Implemented the redesigned experience in Wix.</li></ul></div>
+    </section>
+    <section class="flag-section" id="fp-impact">
+      <p class="projects-kicker">Coach feedback</p><h2>A clearer experience for everyday resource discovery.</h2>
+      <div class="flag-feedback"><h3>What coaches told us</h3><p>Coaches described the redesigned Resource Center as easier to use, with clearer pathways to the tools they rely on daily.</p><p class="flag-caption">Summary of qualitative coach feedback, not a measured percentage change.</p></div>
+      
+    </section>
+    <section class="flag-section flag-two">
+      <div><p class="projects-kicker">Reflection & next steps</p><h2>Make the structure visible in the interface.</h2></div>
+      <div class="flag-prose"><p>This project connected two layers of the same problem: how resources were organized and how coaches could recognize them on screen. The redesign needed both task-aligned architecture and a consistent hierarchy.</p><h3>What I would validate next</h3><p>I would compare success and time-on-task for common resource-finding scenarios, then examine where newer and experienced coaches still take different paths. That would help distinguish improvements in visual clarity from improvements in task completion.</p></div>
+    </section>
+    <footer class="flag-footer" aria-label="Case study navigation"><a href="#projects-anchor" class="case-return back-link" onclick="go('home','projects-anchor');return false;">Back to selected work</a><a href="#cs2" class="site-action case-next" onclick="go('cs2');return false;"><span class="case-next-label">Next case study</span><span class="case-next-title">Library Homepage Redesign</span></a></footer>
+  </main>
 </div>
 <div id="page-cs2" class="page cs-page">
   <div class="cs-back-bar" style="background:var(--sage);">
@@ -1468,7 +1517,7 @@ function restoreRoute(){
  const route=location.hash.slice(1);
  const homeSections=['projects-anchor','about-anchor','contact-anchor'];
  if(homeSections.includes(route))go('home',route,true);
- else if(['home','work','cs1','cs2','next-play'].includes(route))go(route,null,true);
+ else if(['home','work','cs1','cs2','next-play','resource-center'].includes(route))go(route,null,true);
 }
 window.addEventListener('popstate',restoreRoute);
 window.addEventListener('DOMContentLoaded',restoreRoute);
