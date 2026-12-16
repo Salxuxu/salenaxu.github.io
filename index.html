@@ -359,7 +359,7 @@ body.scrolled-past-hero .hero::before{opacity:0;}
   .hero{padding:80px 24px 60px;flex-direction:column;align-items:center;text-align:center;}
   .hero-avatar{position:relative;right:auto;bottom:auto;height:280px;width:auto;order:-1;margin-bottom:24px;animation:slideUp .6s .3s both;}
   .hero-content{order:1;max-width:100%;}
-  .hero-greeting{white-space:normal;font-size:clamp(28px,8vw,48px);}
+  .hero-greeting{white-space:nowrap;font-size:clamp(28px,8vw,48px);}
   .hero-btns{justify-content:center;}
   .sprite-chickens{left:50%;transform:translateX(-50%);height:100px;}
   .skills{padding:100px 24px 80px;}
@@ -446,7 +446,7 @@ nav{padding:0 max(32px,calc((100vw - 1120px)/2));}
 .hero-btns .btn-secondary:hover{transform:none;box-shadow:none;opacity:.7;}
 .hero-ground{height:52px;background:var(--teal);position:relative;z-index:1;}
 #projects-anchor{padding-top:38px;}
-.hero-greeting{width:auto;border:0;animation:none;overflow:visible;white-space:normal;}
+
 @media(min-width:901px){
   .hero{min-height:560px;height:clamp(560px,70vh,680px);padding:96px max(48px,calc((100vw - 1120px)/2)) 104px;}
   .hero-content{max-width:550px;width:54%;}
